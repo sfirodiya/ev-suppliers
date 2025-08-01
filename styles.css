@@ -1,0 +1,15 @@
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: auto;
+  padding: 1em;
+}
+#search {
+  width: 100%;
+  padding: 0.5em;
+  margin-bottom: 1em;
+}
+#list li {
+  padding: 0.5em 0;
+  border-bottom: 1px solid #ccc;
+}
